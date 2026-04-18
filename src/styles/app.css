@@ -1,0 +1,69 @@
+/* Estilos personalizados para Cantinho da Pizza */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Container responsivo mobile-first */
+.mobile-container {
+  max-width: 480px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Animações suaves */
+.smooth-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Otimizações para performance mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  touch-action: manipulation;
+  user-select: none;
+}
+
+/* Sombras personalizadas */
+.pizza-shadow {
+  box-shadow: 0 4px 6px -1px rgba(139, 69, 19, 0.1),
+    0 2px 4px -1px rgba(139, 69, 19, 0.06);
+}
+
+.pizza-shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(139, 69, 19, 0.1),
+    0 4px 6px -2px rgba(139, 69, 19, 0.05);
+}
+
+/* Efeito de foco personalizado */
+input:focus,
+button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 184, 0, 0.3);
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8b4513;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6d3410;
+}
